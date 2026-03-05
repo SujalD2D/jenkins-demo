@@ -1,0 +1,10 @@
+name: Demo Build
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run Demo
+        run: echo "Build executed successfully"
